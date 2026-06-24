@@ -1,0 +1,559 @@
+:root {
+  --primary: #4361ee;
+  --primary-dark: #3a56d4;
+  --accent: #f72585;
+  --success: #2dc653;
+  --error: #e63946;
+  --warning: #ffd60a;
+  --bg: #f0f4ff;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --text-muted: #5c6070;
+  --border: #dde3f5;
+  --radius: 14px;
+  --shadow: 0 4px 20px rgba(67, 97, 238, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(67, 97, 238, 0.3);
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  color: #fff;
+}
+
+header .logo span {
+  color: var(--warning);
+}
+
+nav a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+nav a:hover { color: #fff; }
+
+/* ── Main container ── */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+/* ── Hero (home) ── */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* ── Lesson grid ── */
+.aulas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.aula-card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.aula-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: var(--primary);
+}
+
+.aula-card .icon {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.aula-card h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.aula-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.aula-card .badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: #eef1ff;
+  border-radius: 20px;
+  padding: 0.2rem 0.65rem;
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+
+/* ── Loading / Error states ── */
+.estado {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+
+.estado.erro { color: var(--error); }
+
+/* ── Lesson page ── */
+.aula-header {
+  margin-bottom: 2rem;
+}
+
+.aula-header .voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.aula-header .voltar:hover { text-decoration: underline; }
+
+.aula-header h1 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 900;
+  color: var(--text);
+}
+
+/* ── Sections ── */
+.secao {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.secao h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.secao p {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+/* ── Examples ── */
+.exemplos-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.exemplos-lista li {
+  background: #f0f4ff;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 8px 8px 0;
+  padding: 0.6rem 1rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+/* ── Exercises ── */
+#secao-exercicios h2 { color: var(--accent); }
+
+.exercicio {
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  background: #fafbff;
+  transition: border-color 0.2s;
+}
+
+.exercicio.correto { border-color: var(--success); background: #f0fff5; }
+.exercicio.errado  { border-color: var(--error);   background: #fff5f5; }
+
+.exercicio-numero {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.exercicio-enunciado {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+/* Multiple choice */
+.alternativas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.alternativa-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-family: inherit;
+  text-align: left;
+  transition: border-color 0.2s, background 0.2s;
+  color: var(--text);
+}
+
+.alternativa-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #f0f4ff;
+}
+
+.alternativa-btn.selecionada {
+  border-color: var(--primary);
+  background: #eef1ff;
+  font-weight: 600;
+}
+
+.alternativa-btn:disabled { cursor: default; }
+
+.alternativa-letra {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--border);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: background 0.2s, color 0.2s;
+}
+
+.alternativa-btn.selecionada .alternativa-letra {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* True / False */
+.verdadeiro-falso {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.vf-btn {
+  flex: 1;
+  padding: 0.65rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  transition: border-color 0.2s, background 0.2s;
+  color: var(--text);
+}
+
+.vf-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #f0f4ff;
+}
+
+.vf-btn.selecionada {
+  border-color: var(--primary);
+  background: #eef1ff;
+  color: var(--primary);
+}
+
+.vf-btn:disabled { cursor: default; }
+
+/* Numeric input */
+.input-numerico {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.input-resposta {
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  width: 160px;
+  transition: border-color 0.2s;
+  color: var(--text);
+}
+
+.input-resposta:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input-resposta:disabled { background: #f5f5f5; }
+
+/* Verify button */
+.btn-verificar {
+  padding: 0.6rem 1.4rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-verificar:hover:not(:disabled) {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.btn-verificar:disabled {
+  background: #b0bec5;
+  cursor: default;
+  transform: none;
+}
+
+/* Feedback */
+.feedback {
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: none;
+}
+
+.feedback.visivel { display: block; }
+
+.feedback.correto {
+  background: #d4edda;
+  color: #1a6630;
+  border: 1px solid #b7dfc4;
+}
+
+.feedback.errado {
+  background: #fde8e8;
+  color: #a01010;
+  border: 1px solid #f5c2c2;
+}
+
+.dica {
+  margin-top: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #7a5800;
+  display: none;
+}
+
+.dica.visivel { display: block; }
+
+/* Score */
+.placar {
+  background: linear-gradient(135deg, var(--primary), #7b2ff7);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  margin-top: 1.5rem;
+  display: none;
+}
+
+.placar.visivel { display: block; }
+
+.placar h3 {
+  font-size: 1.4rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.placar .pontos {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+  margin: 0.75rem 0;
+}
+
+.placar p { font-size: 1rem; opacity: 0.9; }
+
+.placar .btn-refazer {
+  margin-top: 1.25rem;
+  padding: 0.65rem 1.5rem;
+  background: #fff;
+  color: var(--primary);
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.placar .btn-refazer:hover { opacity: 0.85; }
+
+/* ── Navigation between lessons ── */
+.nav-aulas {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1.2rem;
+  border: 2px solid var(--primary);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.nav-btn.invisivel { visibility: hidden; }
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+/* ── No-JS notice ── */
+.sem-js {
+  display: none;
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #7a5800;
+}
+
+/* shown only when JS is off via <noscript> */
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  header {
+    padding: 0.85rem 1rem;
+  }
+
+  main {
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  .secao {
+    padding: 1.25rem;
+  }
+
+  .verdadeiro-falso {
+    flex-direction: column;
+  }
+
+  .input-resposta {
+    width: 100%;
+  }
+
+  .nav-aulas {
+    flex-direction: column;
+  }
+
+  .nav-btn { justify-content: center; }
+}

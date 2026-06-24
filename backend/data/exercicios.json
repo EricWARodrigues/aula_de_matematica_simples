@@ -1,0 +1,244 @@
+{
+  "aulas": {
+    "adicao-subtracao": {
+      "titulo": "Adição e Subtração",
+      "descricao": "Aprenda a somar e subtrair números inteiros com exemplos do dia a dia.",
+      "teoria": "A adição é a operação de juntar quantidades. A subtração é a operação de retirar uma quantidade de outra. Usamos os sinais + para adição e − para subtração.",
+      "exemplos": [
+        "25 + 13 = 38 (some unidades: 5+3=8; dezenas: 2+1=3)",
+        "50 − 17 = 33 (subtraia unidades: 10−7=3 com empréstimo; dezenas: 4−1=3)"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Quanto é 48 + 35?",
+          "resposta": "83",
+          "dica": "Some as unidades primeiro: 8 + 5 = 13. Escreva 3 e leve 1 para as dezenas."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "multipla-escolha",
+          "enunciado": "Uma loja tinha 120 produtos e vendeu 47. Quantos produtos restaram?",
+          "alternativas": ["63", "73", "83", "67"],
+          "resposta": "73",
+          "dica": "Subtraia: 120 − 47. Comece pelas unidades com empréstimo."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "100 − 38 = 72",
+          "resposta": "falso",
+          "dica": "Calcule com cuidado: 100 − 38 = 62, não 72."
+        },
+        {
+          "id": "ex-04",
+          "tipo": "numerica",
+          "enunciado": "Maria tem 56 figurinhas e ganhou mais 29. Quantas figurinhas ela tem agora?",
+          "resposta": "85",
+          "dica": "Some 56 + 29. Lembre-se de somar as unidades primeiro."
+        }
+      ]
+    },
+    "multiplicacao-divisao": {
+      "titulo": "Multiplicação e Divisão",
+      "descricao": "Entenda como multiplicar e dividir números e aplique em situações práticas.",
+      "teoria": "A multiplicação é uma adição repetida. A divisão é a operação de repartir igualmente. Usamos × para multiplicação e ÷ para divisão.",
+      "exemplos": [
+        "6 × 7 = 42 (6 somado 7 vezes)",
+        "42 ÷ 6 = 7 (42 dividido em grupos de 6)"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Quanto é 9 × 8?",
+          "resposta": "72",
+          "dica": "Pense: 9 × 8 é o mesmo que 10 × 8 − 8 = 80 − 8."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "multipla-escolha",
+          "enunciado": "Uma caixa tem 6 fileiras com 12 laranjas cada. Quantas laranjas há no total?",
+          "alternativas": ["62", "72", "68", "78"],
+          "resposta": "72",
+          "dica": "Multiplique o número de fileiras pela quantidade em cada fileira."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "numerica",
+          "enunciado": "84 ÷ 7 = ?",
+          "resposta": "12",
+          "dica": "Pense: qual número multiplicado por 7 dá 84?"
+        },
+        {
+          "id": "ex-04",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "56 ÷ 8 = 7",
+          "resposta": "verdadeiro",
+          "dica": "Verifique: 8 × 7 = 56."
+        }
+      ]
+    },
+    "fracoes": {
+      "titulo": "Frações",
+      "descricao": "Aprenda o que são frações, como representá-las e como operar com elas.",
+      "teoria": "Uma fração representa uma parte de um todo. É escrita como numerador/denominador. O numerador indica quantas partes temos e o denominador indica em quantas partes o todo foi dividido.",
+      "exemplos": [
+        "1/2 representa metade de algo",
+        "Para somar 1/4 + 2/4 = 3/4 (denominadores iguais, some os numeradores)"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Quanto é 1/4 + 2/4? (escreva o resultado como fração, ex: 3/4)",
+          "resposta": "3/4",
+          "dica": "Os denominadores são iguais, então some apenas os numeradores: 1 + 2 = 3."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "multipla-escolha",
+          "enunciado": "Qual fração representa a metade de um todo?",
+          "alternativas": ["1/4", "2/3", "1/2", "3/4"],
+          "resposta": "1/2",
+          "dica": "Metade significa dividir em 2 partes iguais e pegar 1."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "3/6 é equivalente a 1/2.",
+          "resposta": "verdadeiro",
+          "dica": "Simplifique 3/6 dividindo numerador e denominador por 3: 1/2."
+        },
+        {
+          "id": "ex-04",
+          "tipo": "numerica",
+          "enunciado": "Quanto é 5/8 − 2/8? (escreva o resultado como fração)",
+          "resposta": "3/8",
+          "dica": "Os denominadores são iguais. Subtraia os numeradores: 5 − 2 = 3."
+        }
+      ]
+    },
+    "porcentagem": {
+      "titulo": "Porcentagem",
+      "descricao": "Entenda o conceito de porcentagem e saiba aplicá-lo em cálculos do cotidiano.",
+      "teoria": "Porcentagem significa 'por cem'. 50% equivale a 50/100 = 0,5. Para calcular a porcentagem de um valor, multiplique o valor pela porcentagem e divida por 100.",
+      "exemplos": [
+        "20% de 200 = 200 × 20 ÷ 100 = 40",
+        "10% de qualquer número: divida por 10"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Quanto é 10% de 350?",
+          "resposta": "35",
+          "dica": "Para calcular 10%, basta dividir o número por 10."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "multipla-escolha",
+          "enunciado": "Um produto custa R$ 80,00 e está com 25% de desconto. Qual é o valor do desconto?",
+          "alternativas": ["R$ 15,00", "R$ 20,00", "R$ 25,00", "R$ 30,00"],
+          "resposta": "R$ 20,00",
+          "dica": "Calcule 25% de 80: 80 × 25 ÷ 100 = 20."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "50% de 60 é igual a 30.",
+          "resposta": "verdadeiro",
+          "dica": "50% é a metade. Metade de 60 = 30."
+        },
+        {
+          "id": "ex-04",
+          "tipo": "numerica",
+          "enunciado": "Em uma turma de 40 alunos, 30% são meninas. Quantas meninas há na turma?",
+          "resposta": "12",
+          "dica": "Calcule 30% de 40: 40 × 30 ÷ 100."
+        }
+      ]
+    },
+    "geometria": {
+      "titulo": "Geometria: Área e Perímetro",
+      "descricao": "Aprenda a calcular a área e o perímetro de figuras planas.",
+      "teoria": "O perímetro é a soma de todos os lados de uma figura. A área é a medida da superfície interna. Para retângulos: Perímetro = 2 × (base + altura); Área = base × altura.",
+      "exemplos": [
+        "Retângulo com base 5 cm e altura 3 cm: Área = 5 × 3 = 15 cm²",
+        "Mesmo retângulo: Perímetro = 2 × (5 + 3) = 16 cm"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Qual é a área de um retângulo com base 8 cm e altura 5 cm? (em cm²)",
+          "resposta": "40",
+          "dica": "Área do retângulo = base × altura."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "numerica",
+          "enunciado": "Qual é o perímetro de um quadrado com lado 6 cm? (em cm)",
+          "resposta": "24",
+          "dica": "O quadrado tem 4 lados iguais. Perímetro = 4 × lado."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "multipla-escolha",
+          "enunciado": "Um jardim retangular tem 10 m de comprimento e 4 m de largura. Qual é o seu perímetro?",
+          "alternativas": ["24 m", "28 m", "40 m", "14 m"],
+          "resposta": "28 m",
+          "dica": "Perímetro = 2 × (comprimento + largura) = 2 × (10 + 4)."
+        },
+        {
+          "id": "ex-04",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "Um quadrado com lado 4 cm tem área igual a 16 cm².",
+          "resposta": "verdadeiro",
+          "dica": "Área do quadrado = lado × lado = 4 × 4 = 16."
+        }
+      ]
+    },
+    "equacoes": {
+      "titulo": "Equações de 1º Grau",
+      "descricao": "Aprenda a montar e resolver equações simples com uma incógnita.",
+      "teoria": "Uma equação de 1º grau tem a forma ax + b = c, onde x é a incógnita. Para resolver, isole o x usando as operações inversas: se está somando, subtraia; se está multiplicando, divida.",
+      "exemplos": [
+        "x + 5 = 12 → x = 12 − 5 → x = 7",
+        "3x = 18 → x = 18 ÷ 3 → x = 6"
+      ],
+      "exercicios": [
+        {
+          "id": "ex-01",
+          "tipo": "numerica",
+          "enunciado": "Resolva: x + 9 = 15. Qual é o valor de x?",
+          "resposta": "6",
+          "dica": "Isole o x subtraindo 9 dos dois lados: x = 15 − 9."
+        },
+        {
+          "id": "ex-02",
+          "tipo": "numerica",
+          "enunciado": "Resolva: 4x = 32. Qual é o valor de x?",
+          "resposta": "8",
+          "dica": "Divida os dois lados por 4: x = 32 ÷ 4."
+        },
+        {
+          "id": "ex-03",
+          "tipo": "multipla-escolha",
+          "enunciado": "Resolva: 2x − 3 = 11. Qual é o valor de x?",
+          "alternativas": ["5", "6", "7", "8"],
+          "resposta": "7",
+          "dica": "Primeiro some 3 nos dois lados: 2x = 14. Depois divida por 2."
+        },
+        {
+          "id": "ex-04",
+          "tipo": "verdadeiro-falso",
+          "enunciado": "Na equação x − 4 = 10, o valor de x é 14.",
+          "resposta": "verdadeiro",
+          "dica": "Some 4 nos dois lados: x = 10 + 4 = 14."
+        }
+      ]
+    }
+  }
+}

@@ -106,7 +106,7 @@ Exibe feedback na tela
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/matematica-facil.git
+git clone https://github.com/EricWARodrigues/aula_de_matematica_simples.git
 cd matematica-facil
 ```
 
